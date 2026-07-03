@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Beranda - UAS Literasi Digital</title>
+    <style>
+        /* Reset Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        /* Header */
+        header {
+            background-color: #2e7d32; /* Warna hijau alam sesuai tema tumbuhan */
+            color: #ffffff;
+            text-align: center;
+            padding: 60px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e8f5e9;
+        }
+
+        /* Bagian Konten Utama */
+        main {
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        /* Desain Kartu (Card) */
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 10px;
+        }
+
+        /* Detail Identitas & Keterangan */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+
+        .info-table td {
+            padding: 8px 0;
+            vertical-align: top;
+        }
+
+        .info-table td.label {
+            font-weight: bold;
+            color: #555;
+            width: 35%;
+        }
+
+        .info-table td.value {
+            color: #222;
+        }
+
+        /* Penjelasan Materi */
+        .materi-p {
+            color: #555;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Sesi Link & Tombol */
+        .links-section {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .links-section h2 {
+            font-size: 1.5rem;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 10px;
+        }
+
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* Desain Tombol */
+        .btn {
+            display: inline-block;
+            text-align: center;
+            background-color: #0288d1;
+            color: #ffffff;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: #01579b;
+            transform: translateY(-2px);
+        }
+
+        .btn-quiz {
+            background-color: #e65100; /* Warna oranye kontras untuk kuis */
+        }
+
+        .btn-quiz:hover {
+            background-color: #b33c00;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            background-color: #2e7d32;
+            color: #e8f5e9;
+            font-size: 0.9rem;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Halaman Beranda Pembelajaran</h1>
+            <p>Media Edukasi Digital Interaktif & Dokumentasi Tugas Akhir</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <!-- Kartu Identitas Mahasiswa -->
+            <div class="card">
+                <h2>Identitas Mahasiswa</h2>
+                <table class="info-table">
+                    <tr>
+                        <td class="label">Nama</td>
+                        <td class="value">: Rasti Livia</td>
+                    </tr>
+                    <tr>
+                        <td class="label">NIM</td>
+                        <td class="value">: 204230263</td>
+                    </tr>
+                </table>
+                <p style="color: #666; font-size: 0.9rem; font-style: italic; margin-top: auto;">
+                    Program Studi Pendidikan / Sesuai Jurusan Anda
+                </p>
+            </div>
+
+            <!-- Kartu Keterangan UAS -->
+            <div class="card">
+                <h2>Keterangan Projek</h2>
+                <table class="info-table">
+                    <tr>
+                        <td class="label">Tugas</td>
+                        <td class="value">: UAS (Ujian Akhir Semester)</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Mata Kuliah</td>
+                        <td class="value">: Literasi Digital</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Topik Materi</td>
+                        <td class="value">: Bagian Tubuh Tumbuhan</td>
+                    </tr>
+                </table>
+                <p class="materi-p" style="font-size: 0.9rem; margin-top: auto;">
+                    Website ini dirancang sebagai media pembelajaran interaktif untuk mengenali ragam struktur, fungsi, dan anatomi esensial dari bagian tubuh tumbuhan.
+                </p>
+            </div>
+        </div>
+
+        <!-- Bagian Akses Link Pembelajaran -->
+        <section class="links-section">
+            <h2>Akses Media & Sumber Belajar</h2>
+            <p class="materi-p" style="margin-bottom: 25px;">
+                Silakan akses materi ajar lengkap, lembar kerja, serta kuis interaktif mengenai topik <strong>Bagian Tubuh Tumbuhan</strong> melalui tombol di bawah ini:
+            </p>
+            <div class="link-grid">
+                <!-- Link Modul 1 -->
+                <a href="https://drive.google.com/file/d/1Hyv-RmhRcGUm7JWEdmL5hRDpb3Oqd43g/view?usp=drivesdk" target="_blank" class="btn">
+                    📂 Buka Modul Utama (Drive)
+                </a>
+
+                <!-- Link Modul 2 -->
+                <a href="https://drive.google.com/file/d/1tkC1N2BFt9jqvKlikYzLLPwq2JPMFVhc/view?usp=drivesdk" target="_blank" class="btn">
+                    📄 Buka Materi Pendukung (Drive)
+                </a>
+
+                <!-- Link Wordwall Kuis -->
+                <a href="https://wordwall.net/resource/115587209" target="_blank" class="btn btn-quiz">
+                    🎮 Mainkan Kuis Interaktif (Wordwall)
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rasti Livia (204230263) | UAS Literasi Digital - Bagian Tubuh Tumbuhan</p>
+    </footer>
+
+</body>
+</html>
